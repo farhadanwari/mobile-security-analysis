@@ -1,0 +1,318 @@
+LICENSE - EDUCATIONAL USE WITH SECURITY RESEARCH DISCLAIMER
+
+===================================================================
+UNIVERSITY OF LUXEMBOURG ACADEMIC PROJECT
+Malware Analysis & Security Research
+===================================================================
+
+This software is provided by the University of Luxembourg and the project
+contributors for EDUCATIONAL AND RESEARCH PURPOSES ONLY.
+
+---
+
+## EDUCATIONAL PURPOSE LICENSE
+
+### 1. GRANT OF LICENSE
+
+You are granted a non-exclusive, royalty-free license to use this software
+for educational purposes, including:
+
+- Study and analysis of malware patterns
+- Understanding security vulnerabilities
+- Academic research and coursework
+- Security training and demonstration
+- Cybersecurity education in regulated environments
+
+### 2. REQUIRED ATTRIBUTIONS
+
+Any use of this software MUST include:
+
+a) Clear attribution to:
+   - University of Luxembourg
+   - CYBERUS Erasmus Mundus Master Program
+   - Course: Security of Mobile Computing
+   - Instructor: Prof. Jordan Samhi
+
+b) Prominent disclaimer stating:
+   - This is educational malware analysis material
+   - It is NOT intended for malicious purposes
+   - Unauthorized access to computer systems is illegal
+   - Users are responsible for legal compliance
+
+c) Full credit to project team:
+   - Farhad Anwari (Core Payloads)
+   - Azamat Shirinshoev (Application Architecture)
+   - Aslan Kazimov (Obfuscation & Evasion)
+   - Abdelrahman Yousef (API & C2)
+   - Naomi Maronic (Environment Checks)
+
+---
+
+## RESTRICTIONS
+
+### 3. PROHIBITED USES
+
+YOU MAY NOT:
+
+a) Deploy, execute, or run this software maliciously
+b) Use this software to access systems without authorization
+c) Use this software for extortion, data theft, or file encryption attacks
+d) Distribute modified versions without proper disclaimers
+e) Remove or obscure educational disclaimers and attributions
+f) Claim original authorship of this work
+g) Commercialize or sell this software
+h) Use this software in any production environment
+i) Use this software for unauthorized system access
+j) Integrate components into actual malware
+
+### 4. NO WARRANTY
+
+THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+---
+
+## SECURITY RESEARCH DISCLAIMER
+
+### 5. EDUCATIONAL CONTEXT
+
+This project is the result of academic coursework in mobile security research.
+It demonstrates malware analysis techniques and cybersecurity vulnerabilities
+for educational purposes ONLY.
+
+### 6. LEGAL COMPLIANCE
+
+Users of this software are responsible for:
+
+a) Complying with all applicable laws and regulations in their jurisdiction
+b) Not using this software to commit crimes or unauthorized access
+c) Understanding that unauthorized computer access is illegal under:
+   - Computer Fraud and Abuse Act (CFAA) - United States
+   - Computer Misuse Act - United Kingdom
+   - Similar laws in other jurisdictions
+
+d) Obtaining proper authorization before analyzing any real systems
+
+### 7. NO SUPPORT FOR MALICIOUS USE
+
+The creators and University of Luxembourg:
+- Do NOT support malicious use of this software
+- Do NOT provide assistance for illegal activities
+- Disclaim responsibility for any illegal use
+- Encourage responsible disclosure of security findings
+
+---
+
+## ACCEPTABLE USE CASES
+
+### 8. PERMITTED EDUCATIONAL USES
+
+This software may be used for:
+
+✓ Academic coursework and research
+✓ Security training in educational institutions
+✓ Analysis and understanding of malware techniques
+✓ Defense research and countermeasure development
+✓ Secure code review and improvement
+✓ Publication of research findings (with attributions)
+✓ Demonstration in controlled laboratory environments
+
+### 9. REQUIRED CONDITIONS FOR USE
+
+When using this software, you MUST:
+
+1. Include all original attributions and credits
+2. Display the full educational disclaimer prominently
+3. Use only in authorized laboratory environments
+4. Not deploy to any real devices or systems
+5. Not modify without clear modification notices
+6. Not claim original authorship
+7. Ensure compliance with institutional policies
+8. Report security findings responsibly
+
+---
+
+## INTELLECTUAL PROPERTY
+
+### 10. UNIVERSITY IP ACKNOWLEDGMENT
+
+This software contains intellectual property belonging to:
+
+- University of Luxembourg
+- SNT (Security & Trust) Department
+- TruX Research Group
+
+The software is published for research and educational purposes with
+explicit university approval.
+
+### 11. PROJECT ATTRIBUTION
+
+Original development and intellectual property contributions:
+
+- **Farhad Anwari**: Core payload implementations and attack vectors
+- **Azamat Shirinshoev**: Application architecture and optimization
+- **Aslan Kazimov**: Code obfuscation and evasion techniques
+- **Abdelrahman Yousef**: API and C&C infrastructure
+- **Naomi Maronic**: Environment detection and module integration
+
+All contributors acknowledge this as academic coursework under supervision
+of Prof. Jordan Samhi, University of Luxembourg.
+
+---
+
+## RESPONSIBLE DISCLOSURE
+
+### 12. SECURITY VULNERABILITY REPORTING
+
+If you discover vulnerabilities or security issues:
+
+1. DO NOT publish exploits publicly
+2. Report findings to: jordan.samhi@uni.lu
+3. Allow 90 days for response and remediation
+4. Follow responsible disclosure practices
+5. Coordinate with University of Luxembourg
+
+---
+
+## LIMITATION OF LIABILITY
+
+### 13. DISCLAIMER OF DAMAGES
+
+IN NO EVENT SHALL THE UNIVERSITY OF LUXEMBOURG, PROJECT CONTRIBUTORS,
+OR FACULTY BE LIABLE FOR:
+
+- Any direct, indirect, incidental, special, exemplary, or consequential damages
+- Loss of data, profits, or business interruption
+- Unauthorized access to computer systems
+- Legal consequences of misuse
+- Any other liability arising from use of this software
+
+### 14. USER RESPONSIBILITY
+
+By using this software, you acknowledge:
+
+- You understand this is educational material
+- You are responsible for your own actions
+- You will comply with all applicable laws
+- You assume all risk associated with use
+- You will not hold the University or contributors liable
+
+---
+
+## PUBLICATION & CITATION
+
+### 15. REQUIRED CITATIONS
+
+When referencing or building upon this work:
+
+a) Provide complete attribution to all team members
+b) Cite the University of Luxembourg and course information
+c) Include this license and disclaimer
+d) Use the following format (or equivalent):
+
+```
+Original Authors: Farhad Anwari, Azamat Shirinshoev, Aslan Kazimov,
+Abdelrahman Yousef, Naomi Maronic
+Course: Security of Mobile Computing
+Instructor: Prof. Jordan Samhi
+Institution: University of Luxembourg, CYBERUS Master Program
+Year: 2025-2026
+License: Educational Use with Security Disclaimer
+```
+
+---
+
+## MODIFICATIONS & DERIVATIVES
+
+### 16. MODIFICATION RIGHTS
+
+You may modify this software for educational purposes IF:
+
+1. All original attributions are preserved
+2. Modifications are clearly marked and dated
+3. The educational disclaimer is maintained
+4. No malicious functionality is added
+5. Compliance with all restrictions is maintained
+
+### 17. DISTRIBUTION OF MODIFICATIONS
+
+If you distribute modified versions:
+
+1. Include this complete license
+2. Clearly mark all modifications
+3. Preserve all original credits and attributions
+4. Include prominent educational disclaimers
+5. Provide links to original repository
+
+---
+
+## TERMINATION
+
+### 18. LICENSE TERMINATION
+
+This license is automatically terminated if:
+
+- You violate any of these terms
+- You use the software for malicious purposes
+- You remove or obscure attributions or disclaimers
+- You deploy the software to unauthorized systems
+- You attempt unauthorized access to computer systems
+
+Upon termination, you must immediately:
+- Stop using the software
+- Delete all copies
+- Cease any derivative work
+
+---
+
+## SEVERABILITY
+
+If any provision of this license is found invalid or unenforceable, all
+other provisions remain in full effect.
+
+---
+
+## GOVERNING LAW
+
+This license is governed by the laws of Luxembourg and the European Union,
+with disputes subject to Luxembourg jurisdiction.
+
+---
+
+## CONTACT & ATTRIBUTION
+
+### University of Luxembourg
+- **Department:** SNT (Security & Trust)
+- **Website:** https://www.uni.lu/snt-en/
+- **Course:** Security of Mobile Computing
+- **Instructor:** Prof. Jordan Samhi
+- **Email:** jordan.samhi@uni.lu
+
+### CYBERUS Master Program
+- **Website:** https://master-cyberus.eu/
+- **Program:** Erasmus Mundus Joint Master in Cybersecurity
+
+---
+
+## ACKNOWLEDGMENT
+
+By using this software, you acknowledge that you:
+
+✓ Have read and understood this license
+✓ Accept all terms and conditions
+✓ Understand the legal implications
+✓ Will not use this software for unauthorized access
+✓ Will maintain all attributions and disclaimers
+✓ Understand this is educational material only
+
+---
+
+**License Effective Date:** January 28, 2026
+**Version:** 1.0
+**Status:** Active for Educational Use
+
+===================================================================
+EDUCATIONAL USE ONLY - NOT FOR MALICIOUS DEPLOYMENT
+UNIVERSITY OF LUXEMBOURG INTELLECTUAL PROPERTY
+===================================================================
